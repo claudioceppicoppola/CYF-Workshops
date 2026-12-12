@@ -1,15 +1,19 @@
 //increments the number in a node's text
 
-  import { header } from './header.js';
-  import { main } from './main.js';
+  import { Header } from './header.js';
+  import { Main } from './main.js';
 
-function increment(node) {
+/*function increment(node) {
   let current = node.textContent;
   node.textContent = Number(current) + 1;
-}
+}*/
 
 export function App() {
   const body = document.createElement("body");
+  body.appendChild(Header());
+  body.appendChild(Main());
+  return body;
+}
 
   /*const header = document.createElement("header");
   header.innerHTML = `
@@ -24,7 +28,7 @@ export function App() {
         <p id="counter" data-testid="counter">0</p>
         <button id="increment">Increment</button>
     `;
-  body.appendChild(main);*/
+  body.appendChild(main);
 
   const button = body.querySelector("#increment");
   const counter = body.querySelector("#counter");
@@ -33,4 +37,4 @@ export function App() {
   });
 
   return body;
-}
+}*/
