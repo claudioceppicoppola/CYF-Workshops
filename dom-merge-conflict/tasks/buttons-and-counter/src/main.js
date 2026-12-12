@@ -1,6 +1,14 @@
+  export function Main() {
   const main = document.createElement("main");
   main.innerHTML = `
         <p id="counter" data-testid="counter">0</p>
         <button id="increment">Increment</button>
     `;
-  body.appendChild(main);
+  const button =main.querySelector("#increment");
+  const counter =main.querySelector("#counter");
+  button.addEventListener("click", () => {
+    increment(counter);
+  });
+
+  return main;
+}
